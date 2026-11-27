@@ -1,6 +1,6 @@
 # Deploy to Streamlit Community Cloud
 
-This project is prepared for Streamlit Community Cloud. It uses the existing `requirements.txt`, installs Java 17 from `packages.txt` for Spark ALS training, and can seed demo accounts from Streamlit secrets.
+This project is prepared for Streamlit Community Cloud. The root `requirements.txt` contains only the packages needed to start the app. Spark/Java model training, MySQL, and AWS S3 dependencies are optional and are not installed by the Cloud app by default. The app can seed demo accounts from Streamlit secrets.
 
 ## Publish the app
 
